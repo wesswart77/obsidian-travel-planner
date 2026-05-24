@@ -1,9 +1,9 @@
 {
   "id": "travel-planner",
   "name": "Travel Planner",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "minAppVersion": "1.4.0",
-  "description": "Plan trips in Obsidian: itineraries, packing lists, accommodation notes, and destination pages.",
+  "description": "Plan trips in plain markdown: itineraries, packing lists, accommodation notes, and destination pages.",
   "author": "wesswart77",
   "authorUrl": "https://github.com/wesswart77",
   "fundingUrl": "https://www.buymeacoffee.com/wesswart77",
