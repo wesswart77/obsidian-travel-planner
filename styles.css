@@ -1,0 +1,22 @@
+/* Travel Planner Plugin Styles */
+.travel-sidebar { padding: 8px; }
+.travel-sidebar-header { display: flex; align-items: center; justify-content: space-between; margin-bottom: 12px; }
+.travel-sidebar-header h4 { margin: 0; font-size: 1.1em; }
+.travel-new-btn { padding: 3px 10px; border-radius: 4px; background: var(--interactive-accent); color: var(--text-on-accent); border: none; cursor: pointer; font-size: 0.85em; }
+.travel-new-btn:hover { background: var(--interactive-accent-hover); }
+.travel-group-title { margin: 12px 0 4px 0; font-size: 0.85em; text-transform: uppercase; letter-spacing: 0.05em; color: var(--text-muted); }
+.travel-trip-list { display: flex; flex-direction: column; gap: 6px; }
+.travel-trip-item { padding: 8px; border-radius: 6px; background: var(--background-secondary); border-left: 3px solid var(--background-modifier-border); }
+.travel-trip-item.status-current { border-left-color: #4caf50; }
+.travel-trip-item.status-upcoming { border-left-color: #2196f3; }
+.travel-trip-item.status-past { border-left-color: var(--text-faint); opacity: 0.75; }
+.travel-trip-name { font-weight: 600; color: var(--text-accent); cursor: pointer; text-decoration: none; display: block; margin-bottom: 4px; }
+.travel-trip-name:hover { text-decoration: underline; }
+.travel-trip-meta { display: flex; flex-wrap: wrap; gap: 4px; font-size: 0.8em; align-items: center; }
+.travel-trip-dates { color: var(--text-muted); }
+.travel-status-badge { padding: 1px 6px; border-radius: 10px; font-size: 0.75em; font-weight: 600; text-transform: uppercase; }
+.badge-upcoming { background: rgba(33,150,243,0.15); color: #2196f3; }
+.badge-current { background: rgba(76,175,80,0.15); color: #4caf50; }
+.badge-past { background: var(--background-modifier-hover); color: var(--text-muted); }
+.travel-type-badge { padding: 1px 6px; border-radius: 10px; font-size: 0.75em; background: var(--background-modifier-hover); color: var(--text-muted); }
+.travel-empty { color: var(--text-muted); font-style: italic; text-align: center; margin-top: 20px; }
